@@ -7,7 +7,7 @@ name = "galaxies"
 version = "0.1.0"
 description = "Galaxies — Python package."
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
 authors = [
     { name = "Vasiliy Zdanovskiy", email = "vasilyvz@gmail.com" }
 ]
@@ -18,7 +18,6 @@ keywords = ["galaxies"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.9",
@@ -45,7 +44,7 @@ Repository = "https://github.com/vasilyvz/galaxies"
 Issues = "https://github.com/vasilyvz/galaxies/issues"
 
 [tool.setuptools.packages.find]
-where = ["src"]
+where = ["."]
 
 [tool.black]
 line-length = 88
@@ -59,4 +58,4 @@ ignore_missing_imports = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["src"]
+pythonpath = ["."]

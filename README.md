@@ -24,9 +24,9 @@ pip install -e .
 python -m venv .venv
 source .venv/bin/activate   # or .venv\Scripts\activate on Windows
 pip install -e ".[dev]"
-black src tests
-flake8 src tests
-mypy src
+black galaxies tests
+flake8 galaxies tests
+mypy galaxies
 pytest
 ```
 

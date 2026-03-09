@@ -24,6 +24,13 @@ For data download (Vizier, SDSS), install the optional dependency:
 pip install galaxies[data]
 ```
 
+For MaNGA IFU 2D maps (velocity + dispersion via Marvin):
+
+```bash
+pip install galaxies[ifu]
+# then: from galaxies.manga_ifu import get_manga_ifu_data; v, s = get_manga_ifu_data('8485-1901')
+```
+
 Then run:
 
 ```bash

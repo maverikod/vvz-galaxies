@@ -15,6 +15,8 @@ Observational galaxy data for L2 scale analysis.
 | LocalGroup_dwarfs | dwarf_galaxies | 194 | [ref](https://ui.adsabs.harvard.edu/abs/2007AJ....133..715M) |
 | SDSS_MaNGA | sparc_extension | 4500 | [ref](https://www.sdss.org/dr17/manga/) |
 
+**NSA / SDSS bulk:** https://data.sdss.org. Data gaps and future sources: see project `docs/DATA_GAPS.md`.
+
 ## Parameters
 
 See metadata/parameter_descriptions.csv for params, units, descriptions.

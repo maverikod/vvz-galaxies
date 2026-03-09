@@ -66,6 +66,31 @@ CATALOGS = [
         "source_url": "https://ui.adsabs.harvard.edu/abs/2007AJ....133..715M",
         "rename": {"Name": "id", "Dist": "dist_mpc", "Vhel": "v_kin"},
     },
+    # UDG and BCG extensions (see docs/DATA_GAPS.md)
+    {
+        "name": "SMUDGes_UDG",
+        "vizier_id": "J/ApJS/267/27",
+        "category": "dwarf_galaxies",
+        "type_label": "UDG",
+        "source_url": "https://ui.adsabs.harvard.edu/abs/2023ApJS..267...27K",
+        "rename": {"Name": "id", "z": "redshift"},
+    },
+    {
+        "name": "Dragonfly_Wide",
+        "vizier_id": "J/ApJ/909/74",
+        "category": "dwarf_galaxies",
+        "type_label": "LowSB",
+        "source_url": "https://ui.adsabs.harvard.edu/abs/2021ApJ...909...74D",
+        "rename": {},
+    },
+    {
+        "name": "Coma_GMP",
+        "vizier_id": "VII/42A",
+        "category": "clusters",
+        "type_label": "BCG_Coma",
+        "source_url": "https://ui.adsabs.harvard.edu/abs/1989gfc..book.....G",
+        "rename": {"GMP": "id"},
+    },
 ]
 
 # SDSS/MaNGA: not in Vizier, query via astroquery

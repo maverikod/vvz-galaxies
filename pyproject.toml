@@ -41,6 +41,9 @@ data = [
     "pandas>=2.0",
     "pyarrow>=14.0",
 ]
+ifu = [
+    "sdss-marvin>=2.6",
+]
 
 [project.urls]
 Homepage = "https://github.com/vasilyvz/galaxies"

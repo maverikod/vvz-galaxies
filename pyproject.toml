@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "galaxies"
+version = "0.1.0"
+description = "Galaxies — Python package."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Vasiliy Zdanovskiy", email = "vasilyvz@gmail.com" }
+]
+maintainers = [
+    { name = "Vasiliy Zdanovskiy", email = "vasilyvz@gmail.com" }
+]
+keywords = ["galaxies"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "black>=23",
+    "flake8>=6",
+    "mypy>=1.0",
+    "pytest>=7",
+]
+
+[project.urls]
+Homepage = "https://github.com/vasilyvz/galaxies"
+Documentation = "https://github.com/vasilyvz/galaxies#readme"
+Repository = "https://github.com/vasilyvz/galaxies"
+Issues = "https://github.com/vasilyvz/galaxies/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.black]
+line-length = 88
+target-version = ["py39"]
+
+[tool.mypy]
+python_version = "3.9"
+warn_return_any = true
+warn_unused_configs = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

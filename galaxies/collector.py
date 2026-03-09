@@ -33,6 +33,7 @@ def collect_galaxy_data(
     output_dir = Path(output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
 
+    # L2 data collection started
     # 1. SPARC (Spirals)
     sparc = Vizier.get_catalogs("J/AJ/152/157/table1")[0].to_pandas()
     sparc["type"] = "Spiral"
@@ -71,6 +72,7 @@ def collect_galaxy_data(
 
 def main() -> None:
     """Run data collection and print summary."""
+    print("--- L2 data collection started ---")
     df = collect_galaxy_data()
     print("Collection finished. Total objects:", len(df))
     print("Files written to data/out (L2_Galaxy_Dataset.parquet, .csv)")

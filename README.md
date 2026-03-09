@@ -18,6 +18,20 @@ cd galaxies
 pip install -e .
 ```
 
+For data download (Vizier, SDSS), install the optional dependency:
+
+```bash
+pip install galaxies[data]
+```
+
+Then run:
+
+```bash
+python -m galaxies.collector
+```
+
+Output is written to `data/out/` (L2_Galaxy_Dataset.parquet, .csv).
+
 ## Development
 
 ```bash

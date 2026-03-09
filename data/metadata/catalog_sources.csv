@@ -1,0 +1,9 @@
+catalog_name,category,source_url,vizier_id,object_count
+SPARC,sparc_extension,https://ui.adsabs.harvard.edu/abs/2016AJ....152..157L,J/AJ/152/157/table1,175
+ATLAS3D,elliptical,https://ui.adsabs.harvard.edu/abs/2011MNRAS.413..813C,J/MNRAS/413/813,871
+MCXC,clusters,https://ui.adsabs.harvard.edu/abs/2011A%26A...534A.109P,J/A+A/534/A109,1743
+Planck_PSZ2,clusters,https://ui.adsabs.harvard.edu/abs/2016A%26A...594A..27P,J/A+A/594/A27,1653
+BH_masses_Zaw2020,elliptical,https://ui.adsabs.harvard.edu/abs/2020ApJ...897..111Z,J/ApJ/897/111,597
+SL2S_lenses,lenses,https://ui.adsabs.harvard.edu/abs/2013ApJ...777...97S,J/ApJ/777/97/table6,61
+LocalGroup_dwarfs,dwarf_galaxies,https://ui.adsabs.harvard.edu/abs/2007AJ....133..715M,J/AJ/133/715,194
+SDSS_MaNGA,sparc_extension,https://www.sdss.org/dr17/manga/,SDSS,4500

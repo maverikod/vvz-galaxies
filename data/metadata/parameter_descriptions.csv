@@ -1,0 +1,11 @@
+parameter,unit,description
+id,—,Object identifier (original or generated)
+ra,deg,Right ascension
+dec,deg,Declination
+redshift,—,Redshift z
+dist_mpc,Mpc,Distance in megaparsecs
+v_kin,km/s,Rotation velocity or velocity dispersion
+mass,M_sun or M500,Stellar or cluster mass
+log_bh_mass,log10(M_BH/M_sun),Black hole mass (log)
+type,—,Galaxy/cluster type label
+source_catalog,—,Catalog of origin
